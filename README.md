@@ -46,6 +46,8 @@ Record whether one fixture or several are affected, whether there is backflow an
 
 ## مقالات عملية | Practical supporting articles
 
+- **فيديو توعوي من قناة مأرب المدينة | Official educational YouTube video:** [صيانة المجاري في دبي: كيف تتجنب تكرار الانسداد؟ / Dubai drain maintenance: reducing recurrent blockages](https://www.youtube.com/watch?v=xKZEiP8f-N0). يكمّل دليل الصيانة الوقائية بأمثلة عن تكرار الانسداد في دبي؛ video reference for the Dubai guidance.
+
 - [جدول الصيانة المبني على الاستخدام والمخاطر](https://maribsanitation.wordpress.com/2026/11/02/how-often-drainage-network-preventive-maintenance-risk-based-schedule/)
 - [مقارنة عقود الصيانة الوقائية ونطاقها](https://maribsanitation.wordpress.com/2026/11/02/compare-drainage-preventive-maintenance-contracts-scope-exclusions-reports/)
 - [إعادة التشغيل بعد إغلاق المنشأة](https://maribsanitation.wordpress.com/2026/11/02/drainage-network-reopening-after-long-closure-preventive-checks/)
