@@ -76,3 +76,11 @@ Record whether one fixture or several are affected, whether there is backflow an
 - [استفسار عن تنسيق المعاينة / Appointment enquiry](https://wa.me/971526480547)
 
 This educational directory is not a promise of availability, licensing, emergency response or work on public sewer networks.
+
+
+## منشورات إضافية حسب الخدمة | Published educational posts
+
+روابط مباشرة إلى مواد مأرب المدينة المنشورة؛ لا تعد تشخيصًا أو دليلًا على تنفيذ أعمال بعقار بعينه.
+
+- [TikTok — ملاحظات وقائية للمطبخ: تجنب سكب الزيت في الحوض](https://www.tiktok.com/@marab_elmadennh_ph/video/7723816615913016596)
+- [TikTok — سجل المصارف المتأثرة وأعمال الصيانة السابقة في دبي](https://www.tiktok.com/@marab_elmadennh_ph/video/7722616074449014017)
